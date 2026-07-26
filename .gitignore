@@ -1,0 +1,6 @@
+.build/
+node_modules/
+backups/
+private-config/
+.DS_Store
+npm-debug.log*

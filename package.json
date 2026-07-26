@@ -1,0 +1,21 @@
+{
+  "name": "codex-micro-scroll-bridge",
+  "description": "Proportional macOS scrolling for the Work Louder Creator Micro 2 joystick",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:AnshSancheti/codex-micro-scroll",
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node bridge.mjs",
+    "test": "node --test",
+    "configure": "node configure-joystick.mjs",
+    "export-config": "node export-config.mjs",
+    "import-config": "node import-config.mjs"
+  },
+  "dependencies": {
+    "node-hid": "^3.2.0"
+  }
+}
